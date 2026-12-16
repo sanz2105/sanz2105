@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130" role="img" aria-label="Highlights: top 0.84 percent in Google PromptWars, 3.5 hours of manual testing cut to 18 minutes, one co-authored conference paper, C# .NET SQL React at ADP">
+<title>Highlights</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#111a33"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="285" height="129" rx="14" fill="url(#bg)" stroke="#ffffff" stroke-opacity="0.10"/>
+<rect x="22" y="24" width="28" height="3" rx="1.5" fill="#5eead4"/>
+<text x="22" y="68" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#f1f5f9">Top 0.84%</text>
+<text x="22" y="92" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#94a3b8">Google PromptWars, rank 190/22,673</text>
+<rect x="305.5" y="0.5" width="285" height="129" rx="14" fill="url(#bg)" stroke="#ffffff" stroke-opacity="0.10"/>
+<rect x="327" y="24" width="28" height="3" rx="1.5" fill="#a78bfa"/>
+<text x="327" y="68" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#f1f5f9">3.5 h  to  18 min</text>
+<text x="327" y="92" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#94a3b8">end-to-end benefits testing,</text>
+<text x="327" y="110" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#94a3b8">automated (internship)</text>
+<rect x="610.5" y="0.5" width="285" height="129" rx="14" fill="url(#bg)" stroke="#ffffff" stroke-opacity="0.10"/>
+<rect x="632" y="24" width="28" height="3" rx="1.5" fill="#7fb8ee"/>
+<text x="632" y="68" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#f1f5f9">1 paper</text>
+<text x="632" y="92" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#94a3b8">co-authored and presented,</text>
+<text x="632" y="110" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#94a3b8">EdInnovate 2026</text>
+<rect x="915.5" y="0.5" width="285" height="129" rx="14" fill="url(#bg)" stroke="#ffffff" stroke-opacity="0.10"/>
+<rect x="937" y="24" width="28" height="3" rx="1.5" fill="#f0abfc"/>
+<text x="937" y="68" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#f1f5f9">C#  .NET  SQL  React</text>
+<text x="937" y="92" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#94a3b8">my daily stack at ADP</text>
+</svg>
